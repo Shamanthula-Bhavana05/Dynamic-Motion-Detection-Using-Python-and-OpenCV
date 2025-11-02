@@ -71,7 +71,7 @@ python dynamic_motion_detection.py
 ## 🎥 YouTube Demo & Explanation
 
 Watch the full video walkthrough of the project:
-📺 **[YouTube Demo – Dynamic Motion Detection Using Python and OpenCV]()**
+📺 **[YouTube Demo – Dynamic Motion Detection Using Python and OpenCV](https://youtu.be/1ZEZ3wvT67M)**
 
 ---
 
@@ -80,5 +80,6 @@ Watch the full video walkthrough of the project:
 **Name:** Shamanthula Bhavana
 
 [**LinkedIn:**](https://www.linkedin.com/in/shamanthula-bhavana-7343bb331)
+
 [**GitHub:**](github.com/Shamanthula-Bhavana05)
 
