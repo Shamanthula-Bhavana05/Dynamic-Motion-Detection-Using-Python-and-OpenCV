@@ -78,6 +78,7 @@ Watch the full video walkthrough of the project:
 ## 👩‍💻 Author
 
 **Name:** Shamanthula Bhavana
-**LinkedIn:** [www.linkedin.com/in/shamanthula-bhavana-7343bb331](https://www.linkedin.com/in/shamanthula-bhavana-7343bb331)
-**GitHub:** [github.com/Shamanthula-Bhavana05](https://github.com/Shamanthula-Bhavana05)
+
+[**LinkedIn:**](https://www.linkedin.com/in/shamanthula-bhavana-7343bb331)
+[**GitHub:**](github.com/Shamanthula-Bhavana05)
 
